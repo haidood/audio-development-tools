@@ -360,6 +360,7 @@ Audio Development Tools (ADT) is a project for advancing sound, speech, and musi
 * [Faug](https://github.com/t2techno/Faug) - A Minimoog Model D emulation with the DSP portion written in Faust. Moog + Faust = Faug.
 * [blocks](https://github.com/dan-german/blocks) - blocks is a modular synthesizer available as standalone, VST3 & AU for Windows and macOS.
 * [Bessel's Trick](https://github.com/fcaspe/BesselsTrick) - Bessel's Trick is a Neural Audio Plugin for fast, live Tone Transformation of Musical Instrument sounds using Frequency Modulation (FM) synthesis.
+* [Chroma Audio](https://haidood.github.io/chroma-release/) - Native C++ Win64 VST3/VST2 and Universal macOS AUv2/VST3 synthesizers and DSP plugins (also installable via the MIT Homebrew Cask tap at https://github.com/haidood/homebrew-chroma-audio) plus the free browser beatmaker Chroma Pocket, offering 5 permanently free plugins ($0), $5/$15 lifetime licensing, and published SHA-256 checksums.
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
 
